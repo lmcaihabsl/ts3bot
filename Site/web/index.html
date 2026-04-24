@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TS3 Music Bot Logs</title>
+    <link rel="stylesheet" href="/app.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="sidebar-head">
+          <div class="brand">TS3 Music Bot</div>
+          <button id="refreshListButton" class="tool-button" type="button">刷新</button>
+        </div>
+        <div id="latestBlock" class="latest-block"></div>
+        <div id="fileList" class="file-list"></div>
+      </aside>
+
+      <main class="content">
+        <div class="toolbar">
+          <div class="toolbar-left">
+            <div id="currentFile" class="current-file">未选择日志</div>
+            <div id="statusText" class="status-text"></div>
+          </div>
+          <div class="toolbar-right">
+            <label class="control">
+              <span>尾部字节</span>
+              <input id="byteInput" type="number" min="1000" max="2000000" step="1000" value="200000" />
+            </label>
+            <label class="toggle">
+              <input id="followToggle" type="checkbox" checked />
+              <span>跟随刷新</span>
+            </label>
+            <button id="refreshContentButton" class="tool-button" type="button">立即刷新</button>
+          </div>
+        </div>
+
+        <pre id="logOutput" class="log-output"></pre>
+      </main>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

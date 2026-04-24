@@ -1,0 +1,51 @@
+services:
+  ts3-music-bot:
+    image: ${TS3AUDIOBOT_IMAGE:-igorferreir4/ts3audiobot:stable}
+    container_name: ts3-music-bot
+    restart: unless-stopped
+    extra_hosts:
+      - "blacklist2.teamspeak.com:0.0.0.0"
+    dns:
+      - 223.5.5.5
+      - 119.29.29.29
+      - 1.1.1.1
+    ports:
+      - "${TS3AUDIOBOT_WEB_PORT:-58913}:58913"
+    volumes:
+      - ts3audiobot-data:/app/data
+      - ./data/ts3audiobot.toml:/app/data/ts3audiobot.toml
+      - ./config/bots:/app/data/bots
+      - ./config/rights.toml:/app/data/rights.toml:ro
+      - ./config/cookies.txt:/app/data/cookies.txt
+      - ./config/qqmusic-cookies.txt:/app/data/qqmusic-cookies.txt
+  ts3-log-viewer:
+    image: node:20-alpine
+    container_name: ts3-log-viewer
+    restart: unless-stopped
+    working_dir: /workspace
+    environment:
+      TS3AB_LOG_VIEWER_HOST: 0.0.0.0
+      TS3AB_LOG_VIEWER_PORT: 9999
+      TS3AB_LOG_VIEWER_USER: ${TS3AB_LOG_VIEWER_USER:-}
+      TS3AB_LOG_VIEWER_PASSWORD: ${TS3AB_LOG_VIEWER_PASSWORD:-}
+    ports:
+      - "${TS3AB_LOG_VIEWER_PORT:-9999}:9999"
+    volumes:
+      - ./tools/log-viewer.js:/workspace/tools/log-viewer.js:ro
+      - ./web:/workspace/web:ro
+      - ./data/logs:/workspace/data/logs
+    command: ["node", "tools/log-viewer.js"]
+  ts3-netease-api:
+    image: binaryify/netease_cloud_music_api:v4.27.0
+    container_name: ts3-netease-api
+    restart: unless-stopped
+    dns:
+      - 223.5.5.5
+      - 119.29.29.29
+      - 1.1.1.1
+    ports:
+      - "3300:3000"
+
+volumes:
+  ts3audiobot-data:
+    name: ts3-music-bot-data
