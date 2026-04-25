@@ -1,0 +1,164 @@
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: #0a0d12;
+  color: #e7edf5;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+.sidebar {
+  border-right: 1px solid #1d2633;
+  background: #0f141c;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.sidebar-head,
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 18px;
+  border-bottom: 1px solid #1d2633;
+}
+
+.brand,
+.current-file {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.latest-block {
+  padding: 14px 18px;
+  border-bottom: 1px solid #1d2633;
+  color: #9fb0c4;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.file-list {
+  overflow: auto;
+  flex: 1;
+}
+
+.file-item {
+  width: 100%;
+  border: 0;
+  border-bottom: 1px solid #18202b;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  padding: 12px 18px;
+  cursor: pointer;
+}
+
+.file-item:hover,
+.file-item.active {
+  background: #162131;
+}
+
+.file-name {
+  font-size: 13px;
+  font-weight: 600;
+  word-break: break-all;
+}
+
+.file-meta {
+  margin-top: 6px;
+  color: #90a2b8;
+  font-size: 12px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 100vh;
+}
+
+.toolbar-left,
+.toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  flex-wrap: wrap;
+}
+
+.status-text {
+  color: #90a2b8;
+  font-size: 13px;
+}
+
+.tool-button {
+  border: 1px solid #2b4059;
+  background: #182435;
+  color: #edf3fb;
+  border-radius: 6px;
+  height: 36px;
+  padding: 0 14px;
+  cursor: pointer;
+}
+
+.tool-button:hover {
+  background: #213149;
+}
+
+.control,
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #9fb0c4;
+  font-size: 13px;
+}
+
+.control input {
+  width: 110px;
+  height: 34px;
+  border-radius: 6px;
+  border: 1px solid #2b4059;
+  background: #111923;
+  color: #edf3fb;
+  padding: 0 10px;
+}
+
+.log-output {
+  margin: 0;
+  padding: 18px;
+  flex: 1;
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font: 12px/1.5 Consolas, "Cascadia Mono", monospace;
+  background: #0b1118;
+}
+
+@media (max-width: 960px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    min-height: 0;
+    border-right: 0;
+    border-bottom: 1px solid #1d2633;
+  }
+
+  .content {
+    min-height: 60vh;
+  }
+}

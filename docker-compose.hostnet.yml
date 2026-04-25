@@ -1,0 +1,69 @@
+services:
+  ts3-music-bot:
+    image: ${TS3AUDIOBOT_IMAGE:-igorferreir4/ts3audiobot:stable}
+    container_name: ts3-music-bot
+    restart: unless-stopped
+    network_mode: host
+    extra_hosts:
+      - "blacklist2.teamspeak.com:0.0.0.0"
+    dns:
+      - 223.5.5.5
+      - 119.29.29.29
+      - 1.1.1.1
+    volumes:
+      - ts3audiobot-data:/app/data
+      - ./data/ts3audiobot.toml:/app/data/ts3audiobot.toml
+      - ./config/bots:/app/data/bots
+      - ./config/rights.toml:/app/data/rights.toml:ro
+      - ./config/cookies.txt:/app/data/cookies.txt
+      - ./config/qqmusic-cookies.txt:/app/data/qqmusic-cookies.txt
+
+  ts3-log-viewer:
+    image: node:20-alpine
+    container_name: ts3-log-viewer
+    restart: unless-stopped
+    working_dir: /workspace
+    network_mode: host
+    environment:
+      TS3AB_LOG_VIEWER_HOST: 0.0.0.0
+      TS3AB_LOG_VIEWER_PORT: 9999
+      TS3AB_LOG_VIEWER_USER: ${TS3AB_LOG_VIEWER_USER:-}
+      TS3AB_LOG_VIEWER_PASSWORD: ${TS3AB_LOG_VIEWER_PASSWORD:-}
+    volumes:
+      - ./tools/log-viewer.js:/workspace/tools/log-viewer.js:ro
+      - ./web:/workspace/web:ro
+      - ./data/logs:/workspace/data/logs
+    command: ["node", "tools/log-viewer.js"]
+
+  ts3-chat-bridge:
+    image: node:20-alpine
+    container_name: ts3-chat-bridge
+    restart: unless-stopped
+    working_dir: /workspace
+    network_mode: host
+    env_file:
+      - .env
+    environment:
+      TS3AB_API_BASE: http://127.0.0.1:58913
+      TS3AB_NETEASE_API_BASE: http://127.0.0.1:3000
+    depends_on:
+      - ts3-music-bot
+      - ts3-netease-api
+    volumes:
+      - .:/workspace
+      - /var/run/docker.sock:/var/run/docker.sock
+    command: ["sh", "-lc", "apk add --no-cache docker-cli >/dev/null && node tools/ts3ab-chat-bridge.js"]
+
+  ts3-netease-api:
+    image: binaryify/netease_cloud_music_api:v4.27.0
+    container_name: ts3-netease-api
+    restart: unless-stopped
+    network_mode: host
+    dns:
+      - 223.5.5.5
+      - 119.29.29.29
+      - 1.1.1.1
+
+volumes:
+  ts3audiobot-data:
+    name: ts3-music-bot-data

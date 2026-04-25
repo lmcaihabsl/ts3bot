@@ -1,0 +1,52 @@
+# Netscape HTTP Cookie File
+# Filtered from C:\Users\Savage\Downloads\cookies.txt
+
+.qq.com	TRUE	/	FALSE	1811572571	pgv_pvid	182232160
+.qq.com	TRUE	/	FALSE	1811572164	fqm_pvqid	13d8bea7-0f52-49ec-ac45-af8df951ed32
+.qq.com	TRUE	/	FALSE	0	fqm_sessionid	4d23c001-910e-4bab-9e13-c4d140c2a17c
+.qq.com	TRUE	/	FALSE	0	pgv_info	ssid=s5646965209
+.y.qq.com	TRUE	/	FALSE	1777014370	ts_last	y.qq.com/
+.y.qq.com	TRUE	/	FALSE	1792564164	ts_refer	www.google.com.hk/
+.y.qq.com	TRUE	/	FALSE	1811572571	ts_uid	3938191532
+.graph.qq.com	TRUE	/	FALSE	1807770645	ui	8B19481D-6A65-4388-9A07-A70C25D75F45
+.ptlogin2.qq.com	TRUE	/	TRUE	0	pt_login_sig	7C*dEq81ZiJ6baLKp1QH5EBVy9Va2RGhgXvK6hh1YNS4E97Y14Cz5Hs1L5B2fqdD
+.ptlogin2.qq.com	TRUE	/	TRUE	0	pt_clientip	d88b78d97342e43c
+.ptlogin2.qq.com	TRUE	/	TRUE	0	pt_serverip	28b97f000001734b
+.ptlogin2.qq.com	TRUE	/	TRUE	0	pt_local_token	-1381409738
+.ptlogin2.qq.com	TRUE	/	TRUE	0	uikey	5945227a3880ade52a0f4b577f4447227969b9d40b3053dbc94682b51ec116b8
+.xui.ptlogin2.qq.com	TRUE	/	FALSE	1777185045	__aegis_uid	28b97f000001734b-d88b78d97342e43c-4474
+.qq.com	TRUE	/	FALSE	0	_qpsvr_localtk	0.7837056844493255
+.ptlogin2.qq.com	TRUE	/	TRUE	0	qrsig	3365b57088dc5f226fdc8d64df758955e5277515c668378599a7d626cf1ca7b1c5b212052d56ab56df63ee00ad41a9447175af6c4113dea9ac177fc36860e7b2
+.ptlogin2.qq.com	TRUE	/	TRUE	1811572298	pt2gguin	o3220371542
+.ptlogin2.qq.com	TRUE	/	TRUE	0	ETK	
+.ptlogin2.qq.com	TRUE	/	TRUE	0	superuin	o3220371542
+.ptlogin2.qq.com	TRUE	/	TRUE	0	supertoken	3454269646
+.ptlogin2.qq.com	TRUE	/	TRUE	0	superkey	z16r6ljZQR0PwRIjEDGYAXqTs88b1mOGxvYvXQgulu4_
+.ptlogin2.qq.com	TRUE	/	TRUE	1779604298	pt_recent_uins	c6c1d3fd032cdb630b0e89666c6f0c159578b4fcc66a4d4f3dffc248dc507a7e1bc8c7e1793733371c3023396c35ee467053fa7b98e20b9e
+.ptlogin2.qq.com	TRUE	/	TRUE	1779604298	pt_guid_sig	c022e8180b99d5762e85c9e6277823aea1a793b1cbc8525231c5a24c0200151d
+.qq.com	TRUE	/	FALSE	1811572298	RK	rI73oSRk2b
+.ptlogin2.qq.com	TRUE	/	TRUE	0	ptnick_3220371542	4f4c
+.qq.com	TRUE	/	FALSE	1811572298	ptcz	41c00f38aa682d25b62b16c1c1e18a111b21ffb2c45cdeacddd3000fca376e12
+.graph.qq.com	TRUE	/	FALSE	0	p_uin	o3220371542
+.graph.qq.com	TRUE	/	FALSE	0	pt4_token	mAEiACu5ZmTc-g*C8LZoIPjt6cL-HTvcM11IhAeGA1g_
+.graph.qq.com	TRUE	/	TRUE	0	p_skey	NsrdrKKm-eMPkC0TfslITw10HvszOsJuJsnooRYVKfM_
+.graph.qq.com	TRUE	/	TRUE	0	pt_oauth_token	0poHDgQQxjaklxuRQ5yjyUi11NBSz9Px-jA7y7ZKrGZV*GL7ht9tHtWzUD50jrdIq*wO254vGWw_
+.graph.qq.com	TRUE	/	TRUE	0	pt_login_type	3
+.qq.com	TRUE	/	FALSE	0	login_type	1
+.qq.com	TRUE	/	FALSE	1777271506	psrf_qqaccess_token	61E853939410385FAB392379211BB052
+.qq.com	TRUE	/	FALSE	1777271506	psrf_qqrefresh_token	B6F6CB9A1CCB3CAAF3BA31E3F26ED4C1
+.qq.com	TRUE	/	FALSE	1777271506	qqmusic_key	Q_H_L_63k3N9giHUcZCXNVPoMXjlZroLpL3PL9wSRRCvTw4Ldw3r7jBZro6xhb5q_ZaKh8EF5146id1nS6SH7uKuLwuI3R6BFP2Ww
+.qq.com	TRUE	/	FALSE	1777271506	uin	3220371542
+.qq.com	TRUE	/	FALSE	1777271506	psrf_musickey_createtime	1777012307
+.qq.com	TRUE	/	FALSE	1777271506	tmeLoginType	2
+.qq.com	TRUE	/	FALSE	1777271506	psrf_qqunionid	E2C5033738835D83A890869FAC5E350E
+.y.qq.com	TRUE	/	FALSE	1811572311	music_ignore_pskey	202306271436Hn@vBj
+.qq.com	TRUE	/	FALSE	1777271506	psrf_qqopenid	D657D336D4E60E05C01232C5D4B4A21E
+.qq.com	TRUE	/	FALSE	1777271506	qm_keyst	Q_H_L_63k3N9giHUcZCXNVPoMXjlZroLpL3PL9wSRRCvTw4Ldw3r7jBZro6xhb5q_ZaKh8EF5146id1nS6SH7uKuLwuI3R6BFP2Ww
+.qq.com	TRUE	/	FALSE	1777271506	wxopenid	
+.qq.com	TRUE	/	FALSE	1777271506	euin	oi-AoeoloK4Poc**
+.qq.com	TRUE	/	FALSE	1777271506	psrf_access_token_expiresAt	1782196307
+.qq.com	TRUE	/	FALSE	1777271506	wxrefresh_token	
+.qq.com	TRUE	/	FALSE	1777271506	wxunionid	
+.i2.y.qq.com	TRUE	/	FALSE	1777014111	ts_last	i2.y.qq.com/n3/cm/pages/myservice/pc/index.html
+.i2.y.qq.com	TRUE	/	FALSE	1811572311	ts_uid	3938191532

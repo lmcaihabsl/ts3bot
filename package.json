@@ -1,0 +1,19 @@
+{
+  "name": "ts3-music-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "TeamSpeak 3 music bot starter powered by TS3AudioBot.",
+  "type": "module",
+  "scripts": {
+    "api": "node tools/ts3ab.js",
+    "play": "node tools/ts3ab.js play",
+    "queue": "node tools/ts3ab.js queue",
+    "stop": "node tools/ts3ab.js stop",
+    "history": "node tools/ts3ab.js history 10",
+    "chat": "node tools/ts3ab-chat-bridge.js",
+    "logs:web": "node tools/log-viewer.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
